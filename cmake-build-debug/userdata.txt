@@ -1,0 +1,7 @@
+6
+mohammad 3039 1083 0 2
+navid 0 3010 0 3
+alireza 0 1916 0 5
+tooraj 0 0 0 1
+revengful 0 0 0 1
+shamshad 0 0 0 0
